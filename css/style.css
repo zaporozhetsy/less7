@@ -1,0 +1,87 @@
+span {
+    color: darkkhaki;
+}
+
+p { 
+    color: rgb(140, 80, 2);
+}
+
+.black {
+    color: rgb(231, 107, 107);
+    text-align: center;
+    
+}
+
+div {
+    color: darkblue;
+}
+a{
+    color: red;
+}
+.reset {
+    background-color: deeppink;
+    
+}
+
+.articlee > p {
+    display: inline-block;
+}
+
+.display {
+    display: inline-block;
+    margin: 30px;
+    
+}
+
+.alol {
+    display: flex ;
+    text-align: justify;
+    box-sizing: border-box;
+}
+.disp {
+   /*width: 250px;
+    margin: 30px 15px;
+    padding: 10px;
+    height: 200px;*/
+    clear: both;
+}
+h2 {
+    clear: both;
+}
+.float {
+  float: left;
+  width: 100px;
+  height: 100px;
+  background: rgb(245, 206, 206);
+}
+
+.clear {
+  clear: both;
+}
+
+.flostt {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    float: left;
+}
+.box {
+    width: 200px;
+    height: 100px;
+    border: 2px solid black;
+   overflow: scroll;
+}
+
+.post {
+    position: relative;
+    top: 10px;
+    left: 5px;
+}
+.position {
+    position: absolute ;
+    bottom: 10 px; 
+}
+.postt {
+    position: fixed;
+    top: 0;
+}
